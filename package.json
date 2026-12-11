@@ -27,6 +27,7 @@
     "tsconfig.json",
     "tsconfig.build.json",
     "README.md",
+    "README.en.md",
     "README.zh.md",
     "README.ru.md",
     "README.ja.md",
